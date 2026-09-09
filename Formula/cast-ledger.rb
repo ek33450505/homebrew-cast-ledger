@@ -1,8 +1,8 @@
 class CastLedger < Formula
   desc "Tamper-evident session receipts + provenance chain over cast.db"
   homepage "https://github.com/ek33450505/cast-ledger"
-  url "https://github.com/ek33450505/cast-ledger/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5d8cf9d00b8cc57c2beba225484af1d434eaa0068040debbaee9395b046d5b04"
+  url "https://github.com/ek33450505/cast-ledger/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "3256dbfd174a93d7e98fb4b8f137e78ec2db08a64fcda77de7c50461ec8718cd"
   license "MIT"
 
   def install
